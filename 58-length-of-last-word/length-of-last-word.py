@@ -1,6 +1,6 @@
 class Solution:
     def lengthOfLastWord(self, s: str) -> int:
-        k=len(s)
+        
         i=0
         while s[i]==' ':
             s=s[i+1:]
